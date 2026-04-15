@@ -1,0 +1,1 @@
+global using CurrencyConverter.Api;

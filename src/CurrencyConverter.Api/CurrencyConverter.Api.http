@@ -1,0 +1,26 @@
+@host = http://localhost:5296
+@token = PASTE_JWT_HERE
+
+### Health (no auth)
+GET {{host}}/health
+
+### Latest rates — needs JWT with role RatesReader, Converter, or Admin
+GET {{host}}/api/v1/rates/latest?base=EUR
+Authorization: Bearer {{token}}
+
+### History — same roles; TRY/PLN/THB/MXN removed from each day's rates
+GET {{host}}/api/v1/rates/history?from=2024-01-01&to=2024-01-05&base=EUR&page=1&pageSize=10
+Authorization: Bearer {{token}}
+
+### Convert — needs role Converter or Admin
+POST {{host}}/api/v1/convert
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "from": "EUR",
+  "to": "USD",
+  "amount": 100
+}
+
+###

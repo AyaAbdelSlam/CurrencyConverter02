@@ -1,0 +1,11 @@
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\bin\Debug\net8.0\CurrencyConverter.Domain.deps.json
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\bin\Debug\net8.0\CurrencyConverter.Domain.dll
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\bin\Debug\net8.0\CurrencyConverter.Domain.pdb
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\CurrencyConverter.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\CurrencyConverter.Domain.AssemblyInfoInputs.cache
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\CurrencyConverter.Domain.AssemblyInfo.cs
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\CurrencyConverter.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\CurrencyConverter.Domain.dll
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\refint\CurrencyConverter.Domain.dll
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\CurrencyConverter.Domain.pdb
+C:\Users\ahemaid\CurrencyConverter\src\CurrencyConverter.Domain\obj\Debug\net8.0\ref\CurrencyConverter.Domain.dll
